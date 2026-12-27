@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PaletoBayX — polski serwer FiveM. Poznaj Paleto Bay i napisz własną historię.">
-  <title>PaletoBayX — FiveM</title>
+  <title>PaletoBayX • Strona główna</title>
   <link rel="icon" href="logo.webp">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +13,7 @@
   <header class="top">
     <nav class="wrap nav" aria-label="Nawigacja główna">
       <a class="brand nav-brand" href="#start" aria-label="Paleto Bay X — strona główna"><span class="mark"><img src="logo.webp" alt=""></span></a>
-      <div class="navlinks"><a href="#start">Start</a><a href="#rozgrywka">Rozgrywka</a><a href="#faq">FAQ</a><a href="administracja.html">Administracja</a></div>
+      <div class="navlinks"><a href="#start">Start</a><a href="#rozgrywka">Rozgrywka</a><a href="#frakcje">Frakcje</a><a href="#faq">FAQ</a><a href="administracja.html">Administracja</a></div>
     </nav>
   </header>
   <main>
@@ -32,9 +32,27 @@
     <section class="wrap section" id="rozgrywka">
       <h2>Jedno miasto. <span>Wiele historii.</span></h2>
       <div class="grid worlds">
-        <article class="card crime"><img src="crime.png" alt="" loading="lazy"><h3>Półświatek</h3><p>Układy, rywalizacja i przysługi z odroczonym terminem. W Paleto reputacja potrafi otworzyć więcej drzwi niż pieniądze.</p></article>
-        <article class="card"><h3>Frakcje</h3><p>Każdy patrol i każde wezwanie to początek nowej historii. Poznaj Paleto od strony ludzi, którzy dbają o miasto.</p></article>
-        <article class="card"><h3>Życie cywilne</h3><p>Zacznij od zwykłej pracy, poznaj sąsiadów i zbuduj życie, do którego Twoja postać będzie chciała wracać.</p></article>
+        <article class="card crime"><h3>Półświatek</h3><p>Układy, rywalizacja i przysługi z odroczonym terminem. W Paleto reputacja potrafi otworzyć więcej drzwi niż pieniądze.</p></article>
+        <article class="card factions"><h3>Frakcje</h3><p>Każdy patrol i każde wezwanie to początek nowej historii. Poznaj Paleto od strony ludzi, którzy dbają o miasto.</p></article>
+        <article class="card civilian"><h3>Życie cywilne</h3><p>Zacznij od zwykłej pracy, poznaj sąsiadów i zbuduj życie, do którego Twoja postać będzie chciała wracać.</p></article>
+      </div>
+    </section>
+    <section class="wrap section faction-section" id="frakcje" aria-labelledby="frakcje-title">
+      <h2 id="frakcje-title">Frakcje <span>Paleto Bay.</span></h2>
+      <p class="faction-intro">Wybierz, jaką rolę odegrasz w mieście: patroluj ulice, ratuj życie albo przywracaj auta do sprawności.</p>
+      <div class="grid faction-cards">
+        <article class="card faction-police">
+          <h3>BCSO</h3><p>Patroluj ulice i okolice Blaine County, reaguj na zgłoszenia i prowadź dochodzenia.</p>
+          <details data-faction-role="1436893309724266618"><summary>Zarząd BCSO</summary><p>Lista pojawi się po synchronizacji z Discordem.</p></details>
+        </article>
+        <article class="card faction-medical">
+          <h3>EMS</h3><p>Wyjeżdżaj do wypadków, udzielaj pomocy na miejscu i opiekuj się pacjentami w szpitalu.</p>
+          <details data-faction-role="1436893221329567824"><summary>Zarząd EMS</summary><p>Lista pojawi się po synchronizacji z Discordem.</p></details>
+        </article>
+        <article class="card faction-garage">
+          <h3>Mechanik</h3><p>Diagnozuj usterki, naprawiaj pojazdy po kolizjach i pomagaj klientom dopasować auta do stylu ich postaci.</p>
+          <details data-faction-role="1442579770935087135"><summary>Zarząd mechanika</summary><p>Lista pojawi się po synchronizacji z Discordem.</p></details>
+        </article>
       </div>
     </section>
     <section class="wrap section faq" id="faq">
@@ -50,6 +68,7 @@
     <a class="button small" href="#rozgrywka">Rozgrywka <span aria-hidden="true">↓</span></a>
   </nav>
   <footer class="wrap footer"><a class="brand" href="#start">PALETOBAY<span class="pink">X</span></a><span>Polski serwer FiveM</span><a href="#start">Do góry ↑</a></footer>
+  <script src="administracja-data.js"></script>
   <script src="links.js"></script>
 </body>
 </html>
