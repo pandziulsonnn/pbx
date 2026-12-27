@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111525"/><stop offset=".58" stop-color="#1b3648"/><stop offset="1" stop-color="#582445"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#9cecf1" stop-opacity=".35"/><stop offset="1" stop-color="#62d9f3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#243342"/><stop offset="1" stop-color="#0d111b"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#a3d8e6" stroke-opacity=".11"/></pattern>
+    <pattern id="trees" width="160" height="195" patternUnits="userSpaceOnUse"><path fill="#101825" d="M16 195v-23H0l12-27H5l11-23H9l11-27 12 27h-7l13 23h-9l14 27H24v23zm63 0v-30H53l19-38H59l19-37H67l19-48 21 48H95l20 37h-12l19 38H92v30zm56 0v-14h-14l11-24h-8l15-36 14 36h-7l11 24h-15v14z"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v960H0z"/>
+  <ellipse cx="1150" cy="370" rx="480" ry="370" fill="url(#moon)"/>
+  <circle cx="1275" cy="230" r="115" fill="none" stroke="#bceff9" opacity=".19"/>
+  <circle cx="1275" cy="230" r="146" fill="none" stroke="#bceff9" stroke-dasharray="2 12" opacity=".32"/>
+  <path d="M0 530l140-49 90 23 122-72 125 46 154-110 54 28 62-77 122 77 103-45 67 52 132-106 65 44 74-59 171 105 129-48v320H0z" fill="#263949" stroke="#7497a4" stroke-opacity=".28"/>
+  <path d="M0 577l213-95 110 40 170-28 92 15 163-66 105 44 78-40 65 32 118-81 85 43 118-34 134 54 149-35v342H0z" fill="#192534"/>
+  <path fill="url(#trees)" d="M0 390h1600v195H0z"/>
+  <path fill="#101825" d="M0 584h1600v376H0z"/>
+  <path fill="url(#road)" d="M1030 960H255l776-372h68z"/>
+  <path d="M694 960l371-372" stroke="#f78ab6" stroke-opacity=".37" stroke-width="4" stroke-dasharray="33 19"/>
+  <path d="M0 585h1600" stroke="#69e1f5" stroke-opacity=".26"/>
+  <path fill="#151a28" stroke="#43546a" d="M1095 584v-40l43-22 52 22v40zm138 0v-57h73v57zm107 0v-39l91-25 79 25v39z"/>
+  <path d="M1117 557h17m17 0h17m85-13h34m87 12h92" stroke="#ff9eae" stroke-width="4" opacity=".75"/>
+  <path fill="url(#grid)" d="M0 0h1600v960H0z"/>
+</svg>
